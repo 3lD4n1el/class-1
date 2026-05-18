@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A2 Día 12 — Acciones simultáneas e interrumpidas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;900&family=Fredoka+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+<button class="arrow" id="prev">←</button>
+<button class="arrow" id="next">→</button>
+<div id="dots"></div>
+
+<div id="stage">
+
+<!-- ══ 0: COVER ══ -->
+<div class="slide cover">
+  <div class="emoji">⏸️</div>
+  <span class="tag-pill">A2 · Día 12</span>
+  <div class="cover-title">Mientras yo jugaba,<br>el mundo cambiaba</div>
+  <div class="cover-sub">Simultaneous &amp; Interrupted Past Actions</div>
+  <ul class="goal-list">
+    <li><span class="ico">🔀</span> Talk about two things happening <strong>at the same time</strong> in the past.</li>
+    <li><span class="ico">⚡</span> Describe a past action that was <strong>interrupted</strong> by another.</li>
+    <li><span class="ico">🧠</span> Know when to use <strong>imperfecto</strong> vs <strong>indefinido</strong>.</li>
+  </ul>
+</div>
+
+<!-- ══ 1: THE TWO TENSES ══ -->
+<div class="slide">
+  <div class="slide-tag">Slide 2 — Quick review</div>
+  <div class="slide-title">The two tenses we'll use 🔧</div>
+  <div class="split2">
+    <div class="split-box imp">
+      <div class="split-title imp">🌊 Pretérito Imperfecto</div>
+      <div class="split-item"><strong>-ar →</strong> -aba, -abas, -aba, -ábamos, -aban</div>
+      <div class="split-item"><strong>-er/-ir →</strong> -ía, -ías, -ía, -íamos, -ían</div>
+      <div class="split-item extra-note imp">⟶ Background, ongoing, repeated actions</div>
+      <div class="split-item">jugaba · comía · vivía</div>
+    </div>
+    <div class="split-box ind">
+      <div class="split-title ind">⚡ Pretérito Indefinido</div>
+      <div class="split-item"><strong>-ar →</strong> -é, -aste, -ó, -amos, -aron</div>
+      <div class="split-item"><strong>-er/-ir →</strong> -í, -iste, -ió, -imos, -ieron</div>
+      <div class="split-item extra-note ind">⟶ Completed, brief, specific actions</div>
+      <div class="split-item">jugué · comí · viví</div>
+    </div>
+  </div>
+  <div class="tip">
+    <div class="ti">💡</div>
+    <div class="tt"><strong>Imperfecto</strong> is a movie playing in the background, and <strong>indefinido</strong> is the things that happen in the foreground.</div>
+  </div>
+</div>
+
+<!-- ══ 2: SIMULTANEOUS ══ -->
+<div class="slide">
+  <div class="slide-tag">Slide 3 — Part 1</div>
+  <div class="slide-title">Simultaneous actions 🔀</div>
+  <div class="body">When two things were happening <strong>at the same time</strong> in the past, both verbs go in <strong>imperfecto</strong>.</div>
+
+  <div class="chips" id="con-chips"></div>
+  <div class="card amber" id="chip-meaning"><span class="chip-placeholder">👆 Tap a connector to see how it works</span></div>
+
+  
+  <div class="card green">
+    <div class="card-header">Examples / Ejemplos:</div>
+    <div class="ex-box">
+      • <span class="hl-con">Cuando</span> <span class="hl-imp">tenía</span> cinco años, <span class="hl-imp">jugaba</span> con carros en el piso.<br>
+      • <span class="hl-con">Mientras</span> mis amigos <span class="hl-imp">jugaban</span> afuera, yo <span class="hl-imp">leía</span> un libro.<br>
+      • <span class="hl-con">Cuando</span> <span class="hl-imp">era</span> pequeño, mi mamá siempre me <span class="hl-imp">leía</span> un cuento antes de dormir.
+    </div>
+  </div>
+  <div class="tip">
+    <div class="ti">🎨</div>
+    <div class="tt"><span class="color-note imp">Blue = imperfecto</span> · <span class="color-note green">Green = connector</span>. Both verbs are imperfecto because both actions were in progress at the same time!</div>
+  </div>
+</div>
+
+<!-- ══ 3: INTERRUPTED ══ -->
+<div class="slide">
+  <div class="slide-tag">Slide 4 — Part 2</div>
+  <div class="slide-title">Interrupted actions ⚡</div>
+  <div class="body">When one action was happening and <strong>another action stopped it</strong>, we mix the two tenses.</div>
+
+  <div class="struct">
+    <div class="sp imp">Imperfecto<small>what was happening</small></div>
+    <div class="sp plus">+</div>
+    <div class="sp con">cuando<small>connector</small></div>
+    <div class="sp plus">+</div>
+    <div class="sp ind">Indefinido<small>the interruption</small></div>
+  </div>
+
+  <div class="card indigo">
+    <div class="card-header indigo">Examples / Ejemplos:</div>
+    <div class="ex-box">
+      • <span class="hl-imp">Estábamos jugando</span> en el patio <span class="hl-con">cuando</span> <span class="hl-ind">empezó</span> a llover.<br>
+      • Alicia <span class="hl-imp">estaba</span> en su cuarto <span class="hl-con">cuando</span> su amigo <span class="hl-ind">tocó</span> la puerta.<br>
+      • Yo <span class="hl-imp">bajaba</span> las escaleras <span class="hl-con">cuando</span> me <span class="hl-ind">caí</span>.<br>
+      • <span class="hl-imp">Miraba</span> televisión <span class="hl-con">cuando</span> se <span class="hl-ind">fue</span> la luz.
+    </div>
+  </div>
+  <div class="tip">
+    <div class="ti">🎨</div>
+    <div class="tt"><span class="color-note imp">Blue = imperfecto</span> (in progress) · <span class="color-note ind">Purple = indefinido</span> (interruption) · <span class="color-note green">Green = connector</span></div>
+  </div>
+</div>
+
+<!-- ══ 4: ESTAR + GERUNDIO ══ -->
+<div class="slide">
+  <div class="slide-tag">Slide 5 — Extra tool</div>
+  <div class="slide-title">Estar + gerundio 🎬</div>
+  <div class="body">To <strong>emphasize</strong> that an action was in progress at a specific moment, use <strong>estar (imperfecto) + gerundio</strong> instead of plain imperfecto.</div>
+
+  <div class="card amber">
+    <table class="cmp-table">
+      <tr><th>Plain imperfecto</th><th>Estar + gerundio (more emphatic)</th></tr>
+      <tr>
+        <td><span class="hl-imp">Miraba</span> el partido cuando llamaste.</td>
+        <td><span class="hl-imp">Estaba mirando</span> el partido cuando llamaste.</td>
+      </tr>
+      <tr>
+        <td><span class="hl-imp">Dormía</span> cuando llegó mamá.</td>
+        <td><span class="hl-imp">Estaba durmiendo</span> cuando llegó mamá.</td>
+      </tr>
+      <tr>
+        <td><span class="hl-imp">Jugábamos</span> cuando empezó a llover.</td>
+        <td><span class="hl-imp">Estábamos jugando</span> cuando empezó a llover.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="card green">
+    <div class="card-header green">How to form the gerundio:</div>
+    <div class="gerund-grid">
+      <div><strong>-ar</strong> → -ando</div><div>jugar → jug<strong>ando</strong></div>
+      <div><strong>-er</strong> → -iendo</div><div>comer → com<strong>iendo</strong></div>
+      <div><strong>-ir</strong> → -iendo</div><div>vivir → viv<strong>iendo</strong></div>
+      <div><strong>dormir</strong> → durmiendo</div><div><strong>leer</strong> → leyendo</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ 5: BEFORE & NOW ══ -->
+<div class="slide">
+  <div class="slide-tag">Slide 6 — Antes y ahora</div>
+  <div class="slide-title">Before &amp; Now 🌍</div>
+  <div class="body">Use imperfecto to describe what life was like <strong>before</strong>. Use present or indefinido for <strong>now / after</strong>.</div>
+
+  <div class="card amber">
+    <div class="card-header amber">Antes del siglo XXI… / Before the 21st century…</div>
+    <div class="timeline-wrap" id="timeline"></div>
+  </div>
+
+  <div class="tip">
+    <div class="ti">🗣️</div>
+    <div class="tt">Can you add your own example? Try: <em>"Antes la gente no <span class="hl-imp">tenía</span> ___. Ahora todos ___."</em></div>
+  </div>
+</div>
+
+<!-- ══ 6: INTERACTIVE PRACTICE ══ -->
+<div class="slide">
+  <div class="slide-tag">Slide 7 — Interactive practice</div>
+  <div class="slide-title">¡Construye la oración! 🏗️</div>
+  <div class="body">Drag or click the pieces in the right order to build a correct sentence. Tap <strong>Check</strong> when ready!</div>
+
+  <div class="card indigo builder-card">
+    <div class="card-subtitle">Build your sentence here:</div>
+    <div id="builder" class="builder-area"></div>
+  </div>
+
+  <div id="word-bank" class="word-bank"></div>
+
+  <div class="button-row">
+    <button id="check-btn" class="btn btn-primary" type="button">Check ✓</button>
+    <button id="reset-btn" class="btn btn-secondary" type="button">Reset 🔄</button>
+    <button id="next-sent-btn" class="btn btn-tertiary" type="button">Next sentence →</button>
+  </div>
+  <div id="build-feedback" class="feedback"></div>
+  <div id="build-counter" class="counter"></div>
+</div>
+
+<!-- ══ 7: QUIZ ══ -->
+<div class="slide">
+  <div class="slide-tag">Slide 8 — Quiz</div>
+  <div class="slide-title">¡A practicar! 🎮</div>
+  <div id="quiz-counter" class="counter"></div>
+  <div id="quiz-area">
+    <div class="quiz-q" id="quiz-q"></div>
+    <div class="quiz-opts" id="quiz-opts"></div>
+    <div class="quiz-feedback" id="quiz-feedback"></div>
+  </div>
+  <div id="quiz-done" class="quiz-done hidden">
+    <div class="quiz-trophy">🏆</div>
+    <div class="quiz-title">Score final:</div>
+    <div id="quiz-score" class="quiz-score"></div>
+    <button id="restart-quiz" class="btn btn-primary" type="button">Try again 🔄</button>
+  </div>
+</div>
+
+<!-- ══ 8: FINAL ══ -->
+<div class="slide final">
+  <div class="stars">⭐⭐⭐</div>
+  <div class="slide-title final-title">¡Excelente trabajo!</div>
+  <p class="body final-body">Now you know how to talk about things that happened at the same time, and how to describe interrupted actions in the past!</p>
+  <div class="pill-row">
+    <div class="pill"><div class="pi">🔀</div><div class="pt">Simultaneous</div><div class="ps">Both: imperfecto</div></div>
+    <div class="pill"><div class="pi">⚡</div><div class="pt">Interrupted</div><div class="ps">Imperfecto + cuando + indefinido</div></div>
+    <div class="pill"><div class="pi">🎬</div><div class="pt">Estar + gerundio</div><div class="ps">Emphasize progress</div></div>
+    <div class="pill"><div class="pi">🔑</div><div class="pt">Key connectors</div><div class="ps">cuando · mientras · al tiempo que</div></div>
+  </div>
+</div>
+
+</div><!-- /stage -->
+
+<script src="script.js"></script>
+</body>
+</html>
